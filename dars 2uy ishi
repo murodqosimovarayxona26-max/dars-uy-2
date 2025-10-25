@@ -1,0 +1,30 @@
+matn=('Uzbekiston vatanim. Vatan ostonadan boshlanadi.Ona vatanim Uzbekiston.')
+# print(matn.lower())
+# print(matn.title())
+# print(matn.capitalize())
+# print(matn.swapcase())
+# print(matn.split())
+# print(matn.replace(input("oldingi suzni kiriting"),input("keyingi suzni kiriting")))
+# print(matn.index('vatanim'))
+# print(matn.index('.'))
+# print(type(matn))
+# if matn.lower():
+#     print('true')
+# else:
+#     print('false')
+
+# if matn.upper():
+#     print('true')
+# else:
+#     print('false')
+
+# if matn.title():
+#         print('true')
+# elif matn.upper():
+#     print('false')
+# elif matn.lower():
+#     print('false')
+# else:
+#     print('bu xato')
+
+
