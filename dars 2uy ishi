@@ -26,5 +26,35 @@ matn=('Uzbekiston vatanim. Vatan ostonadan boshlanadi.Ona vatanim Uzbekiston.')
 #     print('false')
 # else:
 #     print('bu xato')
+# matn=("O'zbekiston vatim mening.Vatan ostonadan boshlanadi.Ona vatanim o'zbekiston")
+# print(matn.strip())
+# print(matn.lstrip())
+# print(matn.rstrip())
+
+# natija=matn.split()
+# print(natija)
+
+# print(",".join(natija))
+# print(matn.rfind("vatanim"))
+# print(matn.count("b"))
+# print(matn.startswith("O'zbekiston"))
+# print(matn.endswith("o'zbekiston"))
+
+# print(matn.isdigit())
+# print("matn".isalnum())
+# print(matn.isalpha())
+# print(" ".isspace())
+# print(matn.islower())
+# print(matn.isupper())
+# print(matn.istitle())
+# print(matn.center(100))
+# print(matn.ljust(2500))
+
+# son=1234
+# print(str(son).zfill(5))
+# print(matn.split(".",2))
+# name="Rayxona"
+# age=18
+# print("Mening ismim {}, yoshim {}da".format(name,age))
 
 
